@@ -6,18 +6,14 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 
 ## 🔴 Live & upcoming matches (auto-updated)
 
-- [New Zealand vs India, 2nd Test — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1539443-new-zealand-vs-india-2nd-test)
-- [Wellington vs Otago, 5th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1552537-otago-vs-wellington-5th-match)
-- [Canterbury vs Auckland, 6th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1552538-auckland-vs-canterbury-6th-match)
-- [Sialkot Region Whites vs Dera Murad Jamali Region, Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1561237-dera-murad-jamali-region-vs-sialkot-region-whites-group-b)
-- [Rajasthan vs Punjab, Super League Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546787-tba-vs-tba-super-league-group-a)
-- [Keralam vs Vidarbha, Super League Group A — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546788-tba-vs-tba-super-league-group-b)
 - [India A Women vs England A Women, 1st unofficial T20I — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1564396-india-a-women-vs-england-a-women-1st-unofficial-t20i)
-- [Andhra vs Mumbai, Super League Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546789-tba-vs-tba-super-league-group-a)
+- [New Zealand vs India, 2nd Test — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1539443-new-zealand-vs-india-2nd-test)
+- [Sialkot Region Whites vs Dera Murad Jamali Region, Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1561237-dera-murad-jamali-region-vs-sialkot-region-whites-group-b)
+- [Mumbai vs Andhra, Super League Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546789-tba-vs-tba-super-league-group-a)
 - [Baroda vs Delhi, Super League Group A — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546790-tba-vs-tba-super-league-group-b)
 - [Abu Dhabi Knight Riders vs MI Emirates, 13th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1557455-abu-dhabi-knight-riders-vs-mi-emirates-13th-match)
-- [Bagmati Province Under-19s vs Karnali Province Under-19s, 9th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1564165-bagmati-province-under-19s-vs-karnali-province-under-19s-9th-match)
 - [Lumbini Province Under-19s vs Madhesh Province Under-19s, 8th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1564164-lumbini-province-under-19s-vs-madhesh-province-under-19s-8th-match)
+- [Bagmati Province Under-19s vs Karnali Province Under-19s, 9th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1564165-bagmati-province-under-19s-vs-karnali-province-under-19s-9th-match)
 - [Faisalabad Region vs Islamabad Region, 23rd Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1561036-faisalabad-region-vs-islamabad-region-23rd-match)
 - [Karachi Region Blues vs Peshawar Region Blues, 21st Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1561034-karachi-region-blues-vs-peshawar-region-blues-21st-match)
 - [Lahore Region Whites vs Sialkot Region Blues, 22nd Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1561035-lahore-region-whites-vs-sialkot-region-blues-22nd-match)
@@ -46,9 +42,15 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Colts Cricket Club vs Nugegoda Sports Welfare Club, Group A — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1560152-colts-cricket-club-vs-nugegoda-sports-welfare-club-group-a)
 - [Kurunegala Youth Cricket Club vs Nondescripts Cricket Club, Group A — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1560153-kurunegala-youth-cricket-club-vs-nondescripts-cricket-club-group-a)
 - [Moors Sports Club vs Panadura Sports Club, Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1560156-moors-sports-club-vs-panadura-sports-club-group-b)
+- [Sinhalese Sports Club vs Ace Capital Cricket Club, Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1560155-sinhalese-sports-club-vs-ace-capital-cricket-club-group-b)
+- [TBA vs TBA, Final — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1561238-tba-vs-tba-final)
+- [Dolphins vs Boland, 17th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1551677-dolphins-vs-boland-17th-match)
+- [Knights vs Warriors, 18th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1551678-knights-vs-warriors-18th-match)
 
 ## Recent results
 
+- [Vidarbha vs Keralam, Super League Group A](https://a2zmatdaan.github.io/cricvega.github.io/match/1546788-tba-vs-tba-super-league-group-b)
+- [Punjab vs Rajasthan, Super League Group B](https://a2zmatdaan.github.io/cricvega.github.io/match/1546787-tba-vs-tba-super-league-group-a)
 - [Desert Vipers vs Gulf Giants, 12th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1557454-desert-vipers-vs-gulf-giants-12th-match)
 - [Pakistan A vs Sri Lanka A, Final](https://a2zmatdaan.github.io/cricvega.github.io/match/1562356-tba-vs-tba-final)
 - [Abu Dhabi Knight Riders vs Sharjah Warriorz, 11th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1557453-abu-dhabi-knight-riders-vs-sharjah-warriorz-11th-match)
@@ -67,8 +69,6 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Gulf Giants vs Dubai Capitals, 10th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1557452-dubai-capitals-vs-gulf-giants-10th-match)
 - [MI Emirates vs Desert Vipers, 9th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1557451-desert-vipers-vs-mi-emirates-9th-match)
 - [Sydney Sixers Women vs Sydney Thunder Women, 38th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1543981-sydney-sixers-women-vs-sydney-thunder-women-38th-match)
-- [South Western Districts Women vs Lions Women, 14th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1554102-south-western-districts-women-vs-lions-women-14th-match)
-- [India Women Under-19s vs England Women Under-19s, 2nd unofficial T20I](https://a2zmatdaan.github.io/cricvega.github.io/match/1554272-india-women-under-19s-vs-england-women-under-19s-2nd-unofficial-t20i)
 
 ## Series
 
