@@ -8,10 +8,7 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 
 - [New Zealand vs Australia, 2nd Test — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1528712-australia-vs-new-zealand-2nd-test)
 - [England vs South Africa, 1st Test — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1525671-south-africa-vs-england-1st-test)
-- [Gambia vs Mali, 5th T20I — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1563766-gambia-vs-mali-5th-t20i)
-- [West Indies Women vs Pakistan Women, 2nd ODI — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1564612-west-indies-women-vs-pakistan-women-2nd-odi)
 - [Bangladesh Women vs New Zealand Women, 1st ODI — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1539524-new-zealand-women-vs-bangladesh-women-1st-odi)
-- [Auckland vs Central Districts, 10th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1552542-central-districts-vs-auckland-10th-match)
 - [Tamil Union Cricket and Athletic Club vs Ace Capital Cricket Club, Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1560161-ace-capital-cricket-club-vs-tamil-union-cricket-and-athletic-club-group-b)
 - [Badureliya Sports Club vs Colts Cricket Club, Group A — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1560158-badureliya-sports-club-vs-colts-cricket-club-group-a)
 - [Colombo Cricket Club vs Moors Sports Club, Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1560163-colombo-cricket-club-vs-moors-sports-club-group-b)
@@ -43,14 +40,19 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Melbourne Stars vs Adelaide Strikers, 5th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545502-melbourne-stars-vs-adelaide-strikers-5th-match)
 - [Bangladesh Women Under-19s vs India Women Under-19s, 2nd Semi-Final — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1566129-tba-vs-tba-2nd-semi-final)
 - [Falcon Risers Hyderabad vs Tiigers Of Kolkata, 21st Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1564788-falcon-risers-hyderabad-vs-tiigers-of-kolkata-21st-match)
-- [Dubai Capitals vs Gulf Giants, Qualifier 2 — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1557475-tba-vs-tba-qualifier-2)
 - [Chennai Singams vs Delhi Superheros, 22nd Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1564789-chennai-singams-vs-delhi-superheros-22nd-match)
+- [Dubai Capitals vs Gulf Giants, Qualifier 2 — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1557475-tba-vs-tba-qualifier-2)
 - [Tasmania Women vs Victoria Women,  at Hobart — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545784-tasmania-women-vs-victoria-women-at-hobart)
+- [Philippines vs Uzbekistan, 3rd Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1566846-philippines-vs-uzbekistan-3rd-match)
+- [Bengal vs Odisha, Elite — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546853-bengal-vs-odisha-elite)
+- [Karnataka vs Assam, Elite — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546851-karnataka-vs-assam-elite)
 
 ## Recent results
 
-- [Dubai Capitals vs MI Emirates, Eliminator](https://a2zmatdaan.github.io/cricvega.github.io/match/1557474-tba-vs-tba-eliminator)
+- [West Indies Women vs Pakistan Women, 2nd ODI](https://a2zmatdaan.github.io/cricvega.github.io/match/1564612-west-indies-women-vs-pakistan-women-2nd-odi)
 - [Delhi Superheros vs Ahmedabad Lions, 20th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1564794-ahmedabad-lions-vs-delhi-superheros-27th-match)
+- [Dubai Capitals vs MI Emirates, Eliminator](https://a2zmatdaan.github.io/cricvega.github.io/match/1557474-tba-vs-tba-eliminator)
+- [Gambia vs Mali, 5th T20I](https://a2zmatdaan.github.io/cricvega.github.io/match/1563766-gambia-vs-mali-5th-t20i)
 - [Srinagar Ke Veer vs Majhi Mumbai, 19th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1564786-majhi-mumbai-vs-srinagar-ke-veer-19th-match)
 - [Hobart Hurricanes vs Brisbane Heat, 4th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1545501-hobart-hurricanes-vs-brisbane-heat-4th-match)
 - [Armed Police Force Women vs Tribhuwan Army Club Women, Final](https://a2zmatdaan.github.io/cricvega.github.io/match/1565366-tba-vs-tba-final)
@@ -67,8 +69,6 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [India Women vs South Africa Women, 1st ODI](https://a2zmatdaan.github.io/cricvega.github.io/match/1543893-south-africa-women-vs-india-women-1st-odi)
 - [Bhutan vs Bahrain, 4th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1565664-bhutan-vs-bahrain-4th-match)
 - [Bangladesh Women Under-19s vs United Arab Emirates Women Under-19s, 11th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1566126-united-arab-emirates-women-under-19s-vs-bangladesh-women-under-19s-11th-match)
-- [Bihar vs Baroda, Elite](https://a2zmatdaan.github.io/cricvega.github.io/match/1546822-baroda-vs-bihar-elite)
-- [Chhattisgarh vs Goa, Elite](https://a2zmatdaan.github.io/cricvega.github.io/match/1546829-goa-vs-chhattisgarh-elite)
 
 ## Series
 
@@ -80,8 +80,6 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [England tour of South Africa 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24198-england-tour-of-south-africa-2026-27)
 - [Logan Cup](https://a2zmatdaan.github.io/cricvega.github.io/series/8794-logan-cup)
 - [CSA 4-Day Series Division 1](https://a2zmatdaan.github.io/cricvega.github.io/series/21185-csa-4-day-series-division-1)
-- [Mali tour of Gambia 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24889-mali-tour-of-gambia-2026-27)
-- [International League T20](https://a2zmatdaan.github.io/cricvega.github.io/series/20921-international-league-t20)
 - [Pakistan Women tour of West Indies 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24904-pakistan-women-tour-of-west-indies-2026-27)
 - [Bangladesh Women tour of New Zealand 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24465-bangladesh-women-tour-of-new-zealand-2026-27)
 - [Quadrangular Twenty20 Series (Thailand)](https://a2zmatdaan.github.io/cricvega.github.io/series/22574-quadrangular-twenty20-series-thailand)
@@ -92,8 +90,10 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [National T20 Silver League 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/1567215-national-t20-silver-league-2026-27)
 - [England Lions tour of South Africa 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24892-england-lions-tour-of-south-africa-2026-27)
 - [Indian Street Premier League](https://a2zmatdaan.github.io/cricvega.github.io/series/23175-indian-street-premier-league)
+- [International League T20](https://a2zmatdaan.github.io/cricvega.github.io/series/20921-international-league-t20)
 - [Women's National Cricket League](https://a2zmatdaan.github.io/cricvega.github.io/series/8897-women-s-national-cricket-league)
 - [Prime Minister Cup Women's National Cricket Tournament](https://a2zmatdaan.github.io/cricvega.github.io/series/19990-prime-minister-cup-women-s-national-cricket-tournament)
+- [Mali tour of Gambia 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24889-mali-tour-of-gambia-2026-27)
 - [Vijay Hazare Trophy](https://a2zmatdaan.github.io/cricvega.github.io/series/8890-vijay-hazare-trophy)
 - [England A Women tour of India 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24901-england-a-women-tour-of-india-2026-27)
 - [Sri Lanka tour of India 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24286-sri-lanka-tour-of-india-2026-27)
