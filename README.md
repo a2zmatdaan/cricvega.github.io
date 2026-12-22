@@ -6,7 +6,8 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 
 ## 🔴 Live & upcoming matches (auto-updated)
 
-- [Thailand vs Philippines, Only T20I — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1567472-thailand-vs-philippines-only-t20i)
+- [Thailand vs Philippines, 1st T20I — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1567472-thailand-vs-philippines-only-t20i)
+- [Thailand vs Philippines, 2nd T20I — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1567957-thailand-vs-philippines-2nd-t20i)
 - [Dera Murad Jamali Ibexes vs Quetta Bears, Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1567246-dera-murad-jamali-ibexes-vs-quetta-bears-group-b)
 - [Hyderabad Hawks vs Rawalpindi Rams, Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1567245-hyderabad-hawks-vs-rawalpindi-rams-group-b)
 - [Islamabad Leopards vs Larkana Bulls, Group A — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1567244-islamabad-leopards-vs-larkana-bulls-group-a)
@@ -45,7 +46,6 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Uttarakhand vs Bihar, Elite — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546876-uttarakhand-vs-bihar-elite)
 - [AJK Jaguars vs Larkana Bulls, Group A — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1567251-ajk-jaguars-vs-larkana-bulls-group-a)
 - [FATA Cheetas vs Rawalpindi Rams, Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1567253-fata-cheetas-vs-rawalpindi-rams-group-b)
-- [Hyderabad Hawks vs Peshawar Markhors, Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1567254-hyderabad-hawks-vs-peshawar-markhors-group-b)
 
 ## Recent results
 
@@ -73,7 +73,7 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 ## Series
 
 - [Big Bash League](https://a2zmatdaan.github.io/cricvega.github.io/series/8044-big-bash-league)
-- [Philippines in Thailand T20I Match 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24937-philippines-in-thailand-t20i-match-2026-27)
+- [Philippines in Thailand T20I Series 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24937-philippines-in-thailand-t20i-series-2026-27)
 - [National T20 Cup Silver League 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/1567215-national-t20-cup-silver-league-2026-27)
 - [India Women tour of South Africa 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24559-india-women-tour-of-south-africa-2026-27)
 - [Indian Street Premier League](https://a2zmatdaan.github.io/cricvega.github.io/series/23175-indian-street-premier-league)
