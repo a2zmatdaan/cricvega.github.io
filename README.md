@@ -6,7 +6,6 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 
 ## 🔴 Live & upcoming matches (auto-updated)
 
-- [Acme vs Seven Rings, 1st Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568157-acme-vs-seven-rings-1st-match)
 - [Bengal vs Keralam, Elite — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546889-bengal-vs-keralam-elite)
 - [Karnataka vs Puducherry, Elite — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546891-karnataka-vs-puducherry-elite)
 - [Tripura vs Odisha, Elite — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546888-tripura-vs-odisha-elite)
@@ -46,10 +45,12 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Sydney Sixers vs Brisbane Heat, 12th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545509-sydney-sixers-vs-brisbane-heat-12th-match)
 - [South Africa vs England, 2nd Test — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1525672-south-africa-vs-england-2nd-test)
 - [Blue Star vs Fortune, 6th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568162-blue-star-vs-fortune-6th-match)
+- [Perth Scorchers vs Melbourne Stars, 13th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545510-perth-scorchers-vs-melbourne-stars-13th-match)
 
 ## Recent results
 
 - [Delhi Superheros vs Srinagar Ke Veer, 32nd Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1564799-delhi-superheros-vs-srinagar-ke-veer-32nd-match)
+- [Acme vs Seven Rings, 1st Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1568157-acme-vs-seven-rings-1st-match)
 - [Ahmedabad Lions vs Chennai Singams, 31st Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1564798-ahmedabad-lions-vs-chennai-singams-31st-match)
 - [Sydney Thunder vs Adelaide Strikers, 10th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1545507-adelaide-strikers-vs-sydney-thunder-10th-match)
 - [Thailand vs Uzbekistan, 2nd T20I](https://a2zmatdaan.github.io/cricvega.github.io/match/1568025-thailand-vs-uzbekistan-2nd-t20i)
@@ -68,15 +69,14 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Quetta Bears vs Dera Murad Jamali Ibexes, Group B](https://a2zmatdaan.github.io/cricvega.github.io/match/1567246-dera-murad-jamali-ibexes-vs-quetta-bears-group-b)
 - [Rawalpindi Rams vs Hyderabad Hawks, Group B](https://a2zmatdaan.github.io/cricvega.github.io/match/1567245-hyderabad-hawks-vs-rawalpindi-rams-group-b)
 - [Islamabad Leopards vs Larkana Bulls, Group A](https://a2zmatdaan.github.io/cricvega.github.io/match/1567244-islamabad-leopards-vs-larkana-bulls-group-a)
-- [Sialkot Bisons vs Lahore Eagles, Group A](https://a2zmatdaan.github.io/cricvega.github.io/match/1567243-lahore-eagles-vs-sialkot-bisons-group-a)
 
 ## Series
 
 - [Vijay Hazare Trophy](https://a2zmatdaan.github.io/cricvega.github.io/series/8890-vijay-hazare-trophy)
 - [Big Bash League](https://a2zmatdaan.github.io/cricvega.github.io/series/8044-big-bash-league)
 - [BCB D3 Trophy T20 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/1568149-bcb-d3-trophy-t20-2026-27)
-- [Indian Street Premier League](https://a2zmatdaan.github.io/cricvega.github.io/series/23175-indian-street-premier-league)
 - [National T20 Cup Silver League 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/1567215-national-t20-cup-silver-league-2026-27)
+- [Indian Street Premier League](https://a2zmatdaan.github.io/cricvega.github.io/series/23175-indian-street-premier-league)
 - [Sri Lanka tour of India 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24286-sri-lanka-tour-of-india-2026-27)
 - [Bangladesh Women tour of New Zealand 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24465-bangladesh-women-tour-of-new-zealand-2026-27)
 - [Uzbekistan in Thailand T20I Series 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24938-uzbekistan-in-thailand-t20i-series-2026-27)
