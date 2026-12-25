@@ -6,10 +6,6 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 
 ## 🔴 Live & upcoming matches (auto-updated)
 
-- [Thailand vs Uzbekistan, 3rd T20I — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568026-thailand-vs-uzbekistan-3rd-t20i)
-- [Thailand vs Uzbekistan, 4th T20I — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568027-thailand-vs-uzbekistan-4th-t20i)
-- [FATA Cheetas vs Peshawar Markhors, Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1567256-fata-cheetas-vs-peshawar-markhors-group-b)
-- [Islamabad Leopards vs Peshawar Panthers, Group A — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1567255-islamabad-leopards-vs-peshawar-panthers-group-a)
 - [Blue Star vs Walton, 4th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568160-blue-star-vs-walton-4th-match)
 - [Australia vs New Zealand, 3rd Test — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1528713-australia-vs-new-zealand-3rd-test)
 - [Citizens Bank vs Seven Rings, 5th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568161-citizens-bank-vs-seven-rings-5th-match)
@@ -46,9 +42,17 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Burgher Recreation Club vs Badureliya Sports Club, Group A — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1560165-burgher-recreation-club-vs-badureliya-sports-club-group-a)
 - [Colombo Cricket Club vs Sinhalese Sports Club, Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1560169-colombo-cricket-club-vs-sinhalese-sports-club-group-b)
 - [Colts Cricket Club vs Kurunegala Youth Cricket Club, Group A — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1560164-colts-cricket-club-vs-kurunegala-youth-cricket-club-group-a)
+- [Panadura Sports Club vs Ace Capital Cricket Club, Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1560167-panadura-sports-club-vs-ace-capital-cricket-club-group-b)
+- [Police Sports Club vs Nugegoda Sports Welfare Club, Group A — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1560166-police-sports-club-vs-nugegoda-sports-welfare-club-group-a)
+- [Tamil Union Cricket and Athletic Club vs Bloomfield Cricket and Athletic Club, Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1560168-tamil-union-cricket-and-athletic-club-vs-bloomfield-cricket-and-athletic-club-gr)
+- [Boland vs Western Province, 26th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1551686-boland-vs-western-province-26th-match)
 
 ## Recent results
 
+- [Uzbekistan vs Thailand, 4th T20I](https://a2zmatdaan.github.io/cricvega.github.io/match/1568027-thailand-vs-uzbekistan-4th-t20i)
+- [FATA Cheetas vs Peshawar Markhors, Group B](https://a2zmatdaan.github.io/cricvega.github.io/match/1567256-fata-cheetas-vs-peshawar-markhors-group-b)
+- [Islamabad Leopards vs Peshawar Panthers, Group A](https://a2zmatdaan.github.io/cricvega.github.io/match/1567255-islamabad-leopards-vs-peshawar-panthers-group-a)
+- [Thailand vs Uzbekistan, 3rd T20I](https://a2zmatdaan.github.io/cricvega.github.io/match/1568026-thailand-vs-uzbekistan-3rd-t20i)
 - [Tiigers Of Kolkata vs Bengaluru Strikers, 34th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1564801-bengaluru-strikers-vs-tiigers-of-kolkata-34th-match)
 - [India vs Sri Lanka, 2nd T20I](https://a2zmatdaan.github.io/cricvega.github.io/match/1529239-india-vs-sri-lanka-2nd-t20i)
 - [Citizens Bank vs Acme, 3rd Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1568159-acme-vs-citizens-bank-3rd-match)
@@ -65,21 +69,17 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Goa vs Maharashtra, Elite](https://a2zmatdaan.github.io/cricvega.github.io/match/1546886-goa-vs-maharashtra-elite)
 - [Jharkhand vs Gujarat, Elite](https://a2zmatdaan.github.io/cricvega.github.io/match/1546880-gujarat-vs-jharkhand-elite)
 - [Rajasthan vs Himachal Pradesh, Elite](https://a2zmatdaan.github.io/cricvega.github.io/match/1546884-himachal-pradesh-vs-rajasthan-elite)
-- [Jammu & Kashmir vs Saurashtra, Elite](https://a2zmatdaan.github.io/cricvega.github.io/match/1546883-jammu-and-kashmir-vs-saurashtra-elite)
-- [Madhya Pradesh vs Baroda, Elite](https://a2zmatdaan.github.io/cricvega.github.io/match/1546878-madhya-pradesh-vs-baroda-elite)
-- [Meghalaya vs Manipur, Plate Group](https://a2zmatdaan.github.io/cricvega.github.io/match/1546892-meghalaya-vs-manipur-plate-group)
-- [Hyderabad (India) vs Mumbai, Elite](https://a2zmatdaan.github.io/cricvega.github.io/match/1546881-mumbai-vs-hyderabad-india-elite)
 
 ## Series
 
+- [Big Bash League](https://a2zmatdaan.github.io/cricvega.github.io/series/8044-big-bash-league)
 - [Uzbekistan in Thailand T20I Series 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24938-uzbekistan-in-thailand-t20i-series-2026-27)
 - [National T20 Cup Silver League 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/1567215-national-t20-cup-silver-league-2026-27)
 - [BCB D3 Trophy T20 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/1568149-bcb-d3-trophy-t20-2026-27)
+- [New Zealand tour of Australia 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24270-new-zealand-tour-of-australia-2026-27)
 - [Vijay Hazare Trophy](https://a2zmatdaan.github.io/cricvega.github.io/series/8890-vijay-hazare-trophy)
-- [Big Bash League](https://a2zmatdaan.github.io/cricvega.github.io/series/8044-big-bash-league)
 - [Indian Street Premier League](https://a2zmatdaan.github.io/cricvega.github.io/series/23175-indian-street-premier-league)
 - [Sri Lanka tour of India 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24286-sri-lanka-tour-of-india-2026-27)
-- [New Zealand tour of Australia 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24270-new-zealand-tour-of-australia-2026-27)
 - [England tour of South Africa 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24198-england-tour-of-south-africa-2026-27)
 - [India Women tour of South Africa 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24559-india-women-tour-of-south-africa-2026-27)
 - [Bangladesh Women tour of New Zealand 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24465-bangladesh-women-tour-of-new-zealand-2026-27)
