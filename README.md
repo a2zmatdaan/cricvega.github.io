@@ -7,18 +7,17 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 ## 🔴 Live & upcoming matches (auto-updated)
 
 - [Australia vs New Zealand, 3rd Test — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1528713-australia-vs-new-zealand-3rd-test)
+- [South Africa vs England, 2nd Test — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1525672-south-africa-vs-england-2nd-test)
+- [Melbourne Stars vs Perth Scorchers, 13th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545510-perth-scorchers-vs-melbourne-stars-13th-match)
 - [Citizens Bank vs Seven Rings, 5th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568161-citizens-bank-vs-seven-rings-5th-match)
 - [Peshawar Panthers vs Peshawar Markhors, Final — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568322-peshawar-panthers-vs-peshawar-markhors-final)
-- [Sydney Sixers vs Brisbane Heat, 12th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545509-sydney-sixers-vs-brisbane-heat-12th-match)
-- [South Africa vs England, 2nd Test — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1525672-south-africa-vs-england-2nd-test)
-- [Perth Scorchers vs Melbourne Stars, 13th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545510-perth-scorchers-vs-melbourne-stars-13th-match)
 - [Blue Star vs Fortune, 6th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568162-blue-star-vs-fortune-6th-match)
 - [Ahmedabad Lions vs Falcon Risers Hyderabad, 35th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1564802-ahmedabad-lions-vs-falcon-risers-hyderabad-35th-match)
 - [Bengaluru Strikers vs Srinagar Ke Veer, 36th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1564803-bengaluru-strikers-vs-srinagar-ke-veer-36th-match)
 - [South Africa Women vs India Women, 1st T20I — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1548868-south-africa-women-vs-india-women-1st-t20i)
 - [Central Districts Women vs Wellington Women, 2nd Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1558125-central-districts-women-vs-wellington-women-2nd-match)
-- [Auckland Women vs Northern Districts Women, 1st Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1558124-auckland-women-vs-northern-districts-women-1st-match)
 - [Otago Women vs Canterbury Women, 3rd Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1558126-otago-women-vs-canterbury-women-3rd-match)
+- [Auckland Women vs Northern Districts Women, 1st Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1558124-auckland-women-vs-northern-districts-women-1st-match)
 - [Central Districts vs Wellington, 1st Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1558092-central-districts-vs-wellington-1st-match)
 - [Karnataka vs Uttar Pradesh, Elite — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546910-karnataka-vs-uttar-pradesh-elite)
 - [Keralam vs Odisha, Elite — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546908-keralam-vs-odisha-elite)
@@ -46,9 +45,11 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Police Sports Club vs Nugegoda Sports Welfare Club, Group A — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1560166-police-sports-club-vs-nugegoda-sports-welfare-club-group-a)
 - [Tamil Union Cricket and Athletic Club vs Bloomfield Cricket and Athletic Club, Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1560168-tamil-union-cricket-and-athletic-club-vs-bloomfield-cricket-and-athletic-club-gr)
 - [Boland vs Western Province, 26th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1551686-boland-vs-western-province-26th-match)
+- [Knights vs Titans, 27th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1551687-knights-vs-titans-27th-match)
 
 ## Recent results
 
+- [Sydney Sixers vs Brisbane Heat, 12th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1545509-sydney-sixers-vs-brisbane-heat-12th-match)
 - [Blue Star vs Walton, 4th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1568160-blue-star-vs-walton-4th-match)
 - [Uzbekistan vs Thailand, 4th T20I](https://a2zmatdaan.github.io/cricvega.github.io/match/1568027-thailand-vs-uzbekistan-4th-t20i)
 - [FATA Cheetas vs Peshawar Markhors, Group B](https://a2zmatdaan.github.io/cricvega.github.io/match/1567256-fata-cheetas-vs-peshawar-markhors-group-b)
@@ -68,7 +69,6 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Sikkim vs Arunachal Pradesh, Plate Group](https://a2zmatdaan.github.io/cricvega.github.io/match/1546893-arunachal-pradesh-vs-sikkim-plate-group)
 - [Delhi vs Chhattisgarh, Elite](https://a2zmatdaan.github.io/cricvega.github.io/match/1546885-delhi-vs-chhattisgarh-elite)
 - [Goa vs Maharashtra, Elite](https://a2zmatdaan.github.io/cricvega.github.io/match/1546886-goa-vs-maharashtra-elite)
-- [Jharkhand vs Gujarat, Elite](https://a2zmatdaan.github.io/cricvega.github.io/match/1546880-gujarat-vs-jharkhand-elite)
 
 ## Series
 
@@ -92,7 +92,7 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Philippines in Thailand T20I Series 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24937-philippines-in-thailand-t20i-series-2026-27)
 - [England Lions tour of South Africa 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24892-england-lions-tour-of-south-africa-2026-27)
 - [Women's National Cricket League](https://a2zmatdaan.github.io/cricvega.github.io/series/8897-women-s-national-cricket-league)
-- [Thailand Tri-Nation T20I Series](https://a2zmatdaan.github.io/cricvega.github.io/series/1566840-thailand-tri-nation-t20i-series)
+- [Thailand Tri-Nation T20I Series](https://a2zmatdaan.github.io/cricvega.github.io/series/24950-thailand-tri-nation-t20i-series)
 - [ICC Cricket World Cup Qualifier Play-off](https://a2zmatdaan.github.io/cricvega.github.io/series/21320-icc-cricket-world-cup-qualifier-play-off)
 - [Logan Cup](https://a2zmatdaan.github.io/cricvega.github.io/series/8794-logan-cup)
 - [England A Women tour of India 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24901-england-a-women-tour-of-india-2026-27)
