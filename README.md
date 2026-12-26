@@ -73,8 +73,8 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 ## Series
 
 - [Big Bash League](https://a2zmatdaan.github.io/cricvega.github.io/series/8044-big-bash-league)
-- [BCB D3 Trophy T20 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/1568149-bcb-d3-trophy-t20-2026-27)
 - [New Zealand tour of Australia 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24270-new-zealand-tour-of-australia-2026-27)
+- [BCB D3 Trophy T20 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/1568149-bcb-d3-trophy-t20-2026-27)
 - [National T20 Cup Silver League 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/1567215-national-t20-cup-silver-league-2026-27)
 - [England tour of South Africa 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24198-england-tour-of-south-africa-2026-27)
 - [Indian Street Premier League](https://a2zmatdaan.github.io/cricvega.github.io/series/23175-indian-street-premier-league)
