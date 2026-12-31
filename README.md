@@ -6,9 +6,6 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 
 ## 🔴 Live & upcoming matches (auto-updated)
 
-- [Adelaide Strikers vs Melbourne Stars, 18th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545515-adelaide-strikers-vs-melbourne-stars-18th-match)
-- [Citizens Bank vs Fortune, 12th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568168-citizens-bank-vs-fortune-12th-match)
-- [Acme vs Blue Star, 13th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568169-acme-vs-blue-star-13th-match)
 - [Lumbini Province vs Nepal APF Club, 4th Match. Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568181-lumbini-province-vs-nepal-apf-club-4th-match-group-b)
 - [Madhesh Province vs Nepal Police Club, 3rd Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568180-madhesh-province-vs-nepal-police-club-3rd-match)
 - [Melbourne Renegades vs Sydney Sixers, 19th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545516-melbourne-renegades-vs-sydney-sixers-19th-match)
@@ -46,9 +43,15 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [India vs Zimbabwe, 1st ODI — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1529241-india-vs-zimbabwe-1st-odi)
 - [South Africa vs England, 3rd Test — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1525673-south-africa-vs-england-3rd-test)
 - [TBA vs TBA, Qualifier 1 — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568173-tba-vs-tba-qualifier-1)
+- [Chennai Singams vs TBA, Final — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1564811-tba-vs-tba-final)
+- [Wellington Women vs Northern Districts Women, 11th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1558134-wellington-women-vs-northern-districts-women-11th-match)
+- [Australia vs New Zealand, 4th Test — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1528714-australia-vs-new-zealand-4th-test)
 
 ## Recent results
 
+- [Acme vs Blue Star, 13th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1568169-acme-vs-blue-star-13th-match)
+- [Adelaide Strikers vs Melbourne Stars, 18th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1545515-adelaide-strikers-vs-melbourne-stars-18th-match)
+- [Fortune vs Citizens Bank, 12th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1568168-citizens-bank-vs-fortune-12th-match)
 - [Philippines Women vs Indonesia Women, 5th T20I](https://a2zmatdaan.github.io/cricvega.github.io/match/1567112-indonesia-women-vs-philippines-women-5th-t20i)
 - [India Women vs South Africa Women, 3rd T20I](https://a2zmatdaan.github.io/cricvega.github.io/match/1548870-south-africa-women-vs-india-women-3rd-t20i)
 - [Tiigers Of Kolkata vs Falcon Risers Hyderabad, Eliminator](https://a2zmatdaan.github.io/cricvega.github.io/match/1564809-tba-vs-tba-eliminator)
@@ -66,9 +69,6 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Central Districts Women vs Northern Districts Women, 4th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1558127-northern-districts-women-vs-central-districts-women-4th-match)
 - [Otago Women vs Wellington Women, 6th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1558129-otago-women-vs-wellington-women-6th-match)
 - [Auckland Women vs Canterbury Women, 5th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1558128-canterbury-women-vs-auckland-women-5th-match)
-- [South Africa Women vs India Women, 2nd T20I](https://a2zmatdaan.github.io/cricvega.github.io/match/1548869-south-africa-women-vs-india-women-2nd-t20i)
-- [Chennai Singams vs Majhi Mumbai, Qualifier 1](https://a2zmatdaan.github.io/cricvega.github.io/match/1564808-tba-vs-tba-qualifier-1)
-- [Acme vs Fortune, 10th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1568166-acme-vs-fortune-10th-match)
 
 ## Series
 
