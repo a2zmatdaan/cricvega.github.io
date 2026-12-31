@@ -6,7 +6,6 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 
 ## 🔴 Live & upcoming matches (auto-updated)
 
-- [Western Province vs Boland, 26th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1551686-boland-vs-western-province-26th-match)
 - [Indonesia Women vs Philippines Women, 5th T20I — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1567112-indonesia-women-vs-philippines-women-5th-t20i)
 - [Citizens Bank vs Fortune, 12th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568168-citizens-bank-vs-fortune-12th-match)
 - [Adelaide Strikers vs Melbourne Stars, 18th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545515-adelaide-strikers-vs-melbourne-stars-18th-match)
@@ -46,6 +45,7 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [TBA vs TBA, Eliminator — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568172-tba-vs-tba-eliminator)
 - [Sydney Sixers vs Adelaide Strikers, 22nd Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545519-sydney-sixers-vs-adelaide-strikers-22nd-match)
 - [India vs Zimbabwe, 1st ODI — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1529241-india-vs-zimbabwe-1st-odi)
+- [South Africa vs England, 3rd Test — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1525673-south-africa-vs-england-3rd-test)
 
 ## Recent results
 
@@ -73,17 +73,17 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 ## Series
 
 - [Big Bash League](https://a2zmatdaan.github.io/cricvega.github.io/series/8044-big-bash-league)
-- [CSA 4-Day Series Division 1](https://a2zmatdaan.github.io/cricvega.github.io/series/21185-csa-4-day-series-division-1)
-- [Indian Street Premier League](https://a2zmatdaan.github.io/cricvega.github.io/series/23175-indian-street-premier-league)
-- [India Women tour of South Africa 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24559-india-women-tour-of-south-africa-2026-27)
 - [Philippines Women tour of Indonesia 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24936-philippines-women-tour-of-indonesia-2026-27)
 - [BCB D3 Trophy T20 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/1568149-bcb-d3-trophy-t20-2026-27)
 - [New Zealand tour of Australia 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24270-new-zealand-tour-of-australia-2026-27)
 - [Major League 4-day Tournament 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/1560145-major-league-4-day-tournament-2026-27)
+- [CSA 4-Day Series Division 1](https://a2zmatdaan.github.io/cricvega.github.io/series/21185-csa-4-day-series-division-1)
 - [Jay Trophy (Men's Elite Cup)](https://a2zmatdaan.github.io/cricvega.github.io/series/23118-jay-trophy-men-s-elite-cup)
 - [New Zealand Cricket Women's Twenty20](https://a2zmatdaan.github.io/cricvega.github.io/series/8819-new-zealand-cricket-women-s-twenty20)
 - [New Zealand Domestic Twenty20](https://a2zmatdaan.github.io/cricvega.github.io/series/8654-new-zealand-domestic-twenty20)
 - [President's Cup Grade-I (1-Day)](https://a2zmatdaan.github.io/cricvega.github.io/series/22581-president-s-cup-grade-i-1-day)
+- [Indian Street Premier League](https://a2zmatdaan.github.io/cricvega.github.io/series/23175-indian-street-premier-league)
+- [India Women tour of South Africa 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24559-india-women-tour-of-south-africa-2026-27)
 - [Vijay Hazare Trophy](https://a2zmatdaan.github.io/cricvega.github.io/series/8890-vijay-hazare-trophy)
 - [England tour of South Africa 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24198-england-tour-of-south-africa-2026-27)
 - [Zimbabwe tour of India 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24283-zimbabwe-tour-of-india-2026-27)
