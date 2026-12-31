@@ -6,9 +6,8 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 
 ## 🔴 Live & upcoming matches (auto-updated)
 
-- [Indonesia Women vs Philippines Women, 5th T20I — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1567112-indonesia-women-vs-philippines-women-5th-t20i)
-- [Citizens Bank vs Fortune, 12th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568168-citizens-bank-vs-fortune-12th-match)
 - [Adelaide Strikers vs Melbourne Stars, 18th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545515-adelaide-strikers-vs-melbourne-stars-18th-match)
+- [Citizens Bank vs Fortune, 12th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568168-citizens-bank-vs-fortune-12th-match)
 - [Acme vs Blue Star, 13th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568169-acme-vs-blue-star-13th-match)
 - [Lumbini Province vs Nepal APF Club, 4th Match. Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568181-lumbini-province-vs-nepal-apf-club-4th-match-group-b)
 - [Madhesh Province vs Nepal Police Club, 3rd Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568180-madhesh-province-vs-nepal-police-club-3rd-match)
@@ -46,9 +45,11 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Sydney Sixers vs Adelaide Strikers, 22nd Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545519-sydney-sixers-vs-adelaide-strikers-22nd-match)
 - [India vs Zimbabwe, 1st ODI — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1529241-india-vs-zimbabwe-1st-odi)
 - [South Africa vs England, 3rd Test — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1525673-south-africa-vs-england-3rd-test)
+- [TBA vs TBA, Qualifier 1 — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568173-tba-vs-tba-qualifier-1)
 
 ## Recent results
 
+- [Philippines Women vs Indonesia Women, 5th T20I](https://a2zmatdaan.github.io/cricvega.github.io/match/1567112-indonesia-women-vs-philippines-women-5th-t20i)
 - [India Women vs South Africa Women, 3rd T20I](https://a2zmatdaan.github.io/cricvega.github.io/match/1548870-south-africa-women-vs-india-women-3rd-t20i)
 - [Tiigers Of Kolkata vs Falcon Risers Hyderabad, Eliminator](https://a2zmatdaan.github.io/cricvega.github.io/match/1564809-tba-vs-tba-eliminator)
 - [Seven Rings vs Walton, 11th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1568167-seven-rings-vs-walton-11th-match)
@@ -68,7 +69,6 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [South Africa Women vs India Women, 2nd T20I](https://a2zmatdaan.github.io/cricvega.github.io/match/1548869-south-africa-women-vs-india-women-2nd-t20i)
 - [Chennai Singams vs Majhi Mumbai, Qualifier 1](https://a2zmatdaan.github.io/cricvega.github.io/match/1564808-tba-vs-tba-qualifier-1)
 - [Acme vs Fortune, 10th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1568166-acme-vs-fortune-10th-match)
-- [Melbourne Stars vs Hobart Hurricanes, 16th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1545513-hobart-hurricanes-vs-melbourne-stars-16th-match)
 
 ## Series
 
@@ -91,7 +91,7 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Women's National Cricket League](https://a2zmatdaan.github.io/cricvega.github.io/series/8897-women-s-national-cricket-league)
 - [National T20 Cup Silver League 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/1567215-national-t20-cup-silver-league-2026-27)
 - [Uzbekistan in Thailand T20I Series 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24938-uzbekistan-in-thailand-t20i-series-2026-27)
-- [Falkland Islands Women tour St Helena 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/1568717-falkland-islands-women-tour-st-helena-2026-27)
+- [Falkland Islands Women tour St Helena 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24952-falkland-islands-women-tour-st-helena-2026-27)
 - [Afghanistan Premier League](https://a2zmatdaan.github.io/cricvega.github.io/series/18936-afghanistan-premier-league)
 - [CSA 3-Day Series Division 2 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/1551603-csa-3-day-series-division-2-2026-27)
 - [Bangladesh Women tour of New Zealand 2026/27](https://a2zmatdaan.github.io/cricvega.github.io/series/24465-bangladesh-women-tour-of-new-zealand-2026-27)
