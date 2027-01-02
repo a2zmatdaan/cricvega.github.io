@@ -6,16 +6,13 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 
 ## 🔴 Live & upcoming matches (auto-updated)
 
+- [Chhattisgarh vs Vidarbha, 1st quarter final — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546928-vidarbha-vs-chhattisgarh-1st-quarter-final)
+- [Uttar Pradesh vs Mumbai, 2nd quarter final — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546929-mumbai-vs-uttar-pradesh-2nd-quarter-final)
 - [Nepal Police Club vs Madhesh Province, 3rd Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568180-madhesh-province-vs-nepal-police-club-3rd-match)
 - [Lumbini Province vs Nepal APF Club, 4th Match. Group B — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568181-lumbini-province-vs-nepal-apf-club-4th-match-group-b)
 - [Central Districts Women vs Canterbury Women, 8th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1558131-central-districts-women-vs-canterbury-women-8th-match)
 - [Northern Districts Women vs Auckland Women, 7th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1558130-northern-districts-women-vs-auckland-women-7th-match)
 - [Wellington Women vs Otago Women, 9th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1558132-wellington-women-vs-otago-women-9th-match)
-- [Central Districts vs Canterbury, 7th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1558098-central-districts-vs-canterbury-7th-match)
-- [Northern Districts vs Auckland, 8th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1558099-northern-districts-vs-auckland-8th-match)
-- [Vidarbha vs Chhattisgarh, 1st quarter final — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546928-vidarbha-vs-chhattisgarh-1st-quarter-final)
-- [Mumbai vs Uttar Pradesh, 2nd quarter final — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546929-mumbai-vs-uttar-pradesh-2nd-quarter-final)
-- [Wellington vs Otago, 9th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1558100-wellington-vs-otago-9th-match)
 - [Sydney Thunder vs Perth Scorchers, 21st Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545518-sydney-thunder-vs-perth-scorchers-21st-match)
 - [Falcon Risers Hyderabad vs Majhi Mumbai, Qualifier 2 — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1564810-tba-vs-tba-qualifier-2)
 - [Karnataka vs Gujarat, 4th quarter final — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546931-karnataka-vs-gujarat-4th-quarter-final)
@@ -30,11 +27,11 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Khan Research Laboratories vs Hyderabad Kingsmen Academy, 13th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568447-khan-research-labs-vs-hyderabad-kingsmen-academy-13th-match)
 - [Markhor IT Solutions vs Pakistan Television, 15th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568449-markhor-it-solutions-vs-pakistan-television-15th-match)
 - [Oil & Gas Development Company Limited vs State Bank of Pakistan, 14th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568448-oil-and-gas-development-company-limited-vs-state-bank-of-pakistan-14th-match)
-- [TBA vs TBA, Eliminator — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568172-tba-vs-tba-eliminator)
+- [Citizens Bank vs Fortune, Eliminator — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568172-tba-vs-tba-eliminator)
 - [Sydney Sixers vs Adelaide Strikers, 22nd Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545519-sydney-sixers-vs-adelaide-strikers-22nd-match)
 - [India vs Zimbabwe, 1st ODI — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1529241-india-vs-zimbabwe-1st-odi)
 - [South Africa vs England, 3rd Test — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1525673-south-africa-vs-england-3rd-test)
-- [TBA vs TBA, Qualifier 1 — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568173-tba-vs-tba-qualifier-1)
+- [Seven Rings vs Walton, Qualifier 1 — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568173-tba-vs-tba-qualifier-1)
 - [Chennai Singams vs TBA, Final — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1564811-tba-vs-tba-final)
 - [Wellington Women vs Northern Districts Women, 11th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1558134-wellington-women-vs-northern-districts-women-11th-match)
 - [Australia vs New Zealand, 4th Test — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1528714-australia-vs-new-zealand-4th-test)
@@ -46,9 +43,15 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Canterbury vs Otago, 12th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1558103-canterbury-vs-otago-12th-match)
 - [Melbourne Stars vs Melbourne Renegades, 23rd Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545520-melbourne-stars-vs-melbourne-renegades-23rd-match)
 - [Perth Scorchers vs Brisbane Heat, 24th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1545521-perth-scorchers-vs-brisbane-heat-24th-match)
+- [TBA vs TBA, 1st Semi-Final — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1546932-tba-vs-tba-1st-semi-final)
+- [Lumbini Province vs Sudur Paschim Province, 5th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568182-lumbini-province-vs-sudur-paschim-province-5th-match)
+- [Nepal Police Club vs Tribhuwan Army Club, 6th Match — Preview](https://a2zmatdaan.github.io/cricvega.github.io/match/1568183-nepal-police-club-vs-tribhuwan-army-club-6th-match)
 
 ## Recent results
 
+- [Wellington vs Otago, 9th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1558100-wellington-vs-otago-9th-match)
+- [Central Districts vs Canterbury, 7th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1558098-central-districts-vs-canterbury-7th-match)
+- [Auckland vs Northern Districts, 8th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1558099-northern-districts-vs-auckland-8th-match)
 - [Blue Star vs Seven Rings, 15th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1568171-blue-star-vs-seven-rings-15th-match)
 - [Hobart Hurricanes vs Brisbane Heat, 20th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1545517-brisbane-heat-vs-hobart-hurricanes-20th-match)
 - [Citizens Bank vs Walton, 14th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1568170-citizens-bank-vs-walton-14th-match)
@@ -66,9 +69,6 @@ Website: https://a2zmatdaan.github.io/cricvega.github.io/ — free live cricket 
 - [Seven Rings vs Walton, 11th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1568167-seven-rings-vs-walton-11th-match)
 - [Sydney Thunder vs Perth Scorchers, 17th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1545514-perth-scorchers-vs-sydney-thunder-17th-match)
 - [Indonesia Women vs Philippines Women, 4th T20I](https://a2zmatdaan.github.io/cricvega.github.io/match/1567111-indonesia-women-vs-philippines-women-4th-t20i)
-- [State Bank of Pakistan vs Hyderabad Kingsmen Academy, 5th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1568439-hyderabad-kingsmen-academy-vs-state-bank-of-pakistan-5th-match)
-- [Ghani vs Markhor IT Solutions, 8th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1568442-ghani-glass-vs-markhor-it-solutions-8th-match)
-- [Pakistan Television vs Khan Research Laboratories, 6th Match](https://a2zmatdaan.github.io/cricvega.github.io/match/1568440-khan-research-labs-vs-pakistan-television-6th-match)
 
 ## Series
 
